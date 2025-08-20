@@ -146,16 +146,6 @@
           }
         },
         {
-          "id": "com.hyfata.najoan:koreanpatch:1.8.5+mc1.21.3@jar",
-          "name": "Korean Patch",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 578977,
-            "url": "https://raw.githubusercontent.com/qdakim/Kart-Taro-Go_distro/refs/heads/main/servers/Kart-Taro-Go-1.21.4/fabricmods/required/koreanpatch-fabric-1.8.5+mc1.21.3.jar",
-            "MD5": "fcf0f59c7f45c751af04527080bc4e28"
-          }
-        },
-        {
           "id": "com.hyfata.najoan:koreanpatch:1.9.0+mc1.21.3@jar",
           "name": "Korean Patch",
           "type": "FabricMod",
@@ -194,6 +184,17 @@
             "size": 265,
             "url": "https://raw.githubusercontent.com/qdakim/Kart-Taro-Go_distro/refs/heads/main/servers/Kart-Taro-Go-1.21.4/files/options.txt",
             "path": "options.txt"
+          }
+        },
+        {
+          "id": "servers.dat",
+          "name": "servers.dat",
+          "type": "File",
+          "artifact": {
+            "size": 96,
+            "url": "https://raw.githubusercontent.com/qdakim/Kart-Taro-Go_distro/refs/heads/main/servers/Kart-Taro-Go-1.21.4/files/servers.dat",
+            "MD5": "a5d79abe032f26e301b082a9a6684e4c",
+            "path": "servers.dat"
           }
         },
         {
